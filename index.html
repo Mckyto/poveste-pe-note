@@ -181,6 +181,19 @@
     .amount small { font-size: 14px; font-weight: 500; letter-spacing: 0; color: var(--muted); }
     .price-note { max-width: 760px; margin: 28px auto 0; color: var(--muted); font-size: 13px; text-align: center; }
     .price-note strong { color: var(--ink); }
+    .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .info-card { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 30px; }
+    .info-card h3 { font: 400 24px Georgia, serif; margin: 0 0 10px; }
+    .info-card p, .info-card li { color: var(--muted); font-size: 14px; }
+    .info-card ul { margin: 0; padding-left: 18px; }
+    .info-card li { margin: 6px 0; }
+    .season-note { max-width: 760px; margin: 28px auto 0; text-align: center; background: var(--blush); color: #984158; border-radius: 16px; padding: 14px 20px; font-size: 14px; font-weight: 700; }
+    .faq-list { max-width: 850px; margin: auto; display: grid; gap: 12px; }
+    .faq-list details { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 0 22px; }
+    .faq-list summary { cursor: pointer; padding: 18px 0; font-weight: 700; color: var(--ink); }
+    .faq-list details[open] summary { border-bottom: 1px solid var(--line); }
+    .faq-list p { color: var(--muted); font-size: 14px; margin: 14px 0 18px; }
+
     .price ul { padding: 0; list-style: none; color: var(--muted); font-size: 14px; flex: 1; }
     .price li { padding: 8px 0; border-bottom: 1px solid #f3e9eb; }
     .price li::before { content: "✓"; color: var(--rose); font-weight: 800; margin-right: 9px; }
@@ -252,7 +265,7 @@
       .hero { grid-template-columns: 1fr; padding-top: 35px; }
       .hero h1 { letter-spacing: -2px; }
       .record-card { min-height: 410px; }
-      .steps, .sample-grid, .prices { grid-template-columns: 1fr; }
+      .steps, .sample-grid, .prices, .info-grid { grid-template-columns: 1fr; }
       .price.popular { transform: none; }
       .form-shell { grid-template-columns: 1fr; }
       .fields { grid-template-columns: 1fr; }
@@ -392,6 +405,82 @@
           </article>
         </div>
         <p class="price-note"><strong>Fără plată pe site.</strong> Trimiterea formularului este o cerere, nu o comandă confirmată. Îți confirmăm în scris pachetul, suma finală, modalitatea de plată și termenul înainte de începerea lucrului.</p>
+      </div>
+    </section>
+
+<section id="livrare" aria-labelledby="delivery-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span>Livrare și plată</span>
+          <h2 id="delivery-title">Simplu, fără surprize</h2>
+          <p>Totul se confirmă în scris înainte să începem lucrul: pachetul, suma finală, modalitatea de plată și termenul de livrare.</p>
+        </div>
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Termen de livrare</h3>
+            <ul>
+              <li><strong>Standard:</strong> 3–5 zile lucrătoare de la confirmarea comenzii în scris.</li>
+              <li><strong>Pachetul Moment:</strong> livrare prioritară, 48 de ore lucrătoare.</li>
+              <li>Livrare digitală, pe e-mail, în format MP3.</li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <h3>Plată</h3>
+            <ul>
+              <li>Plata se face prin <strong>Aircash</strong>, după confirmarea comenzii în scris.</li>
+              <li>Nu colectăm plăți pe site și nu îți cerem datele cardului.</li>
+              <li>Începem lucrul numai după confirmare.</li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <h3>Ce primești</h3>
+            <ul>
+              <li><strong>Mini:</strong> melodie 1–2 minute, versuri personalizate, MP3, o revizie minoră.</li>
+              <li><strong>Poveste:</strong> melodie 2–3 minute, versuri detaliate, MP3 + copertă digitală, două variante de refren, o revizie.</li>
+              <li><strong>Moment:</strong> tot din Poveste + videoclip vertical cu versuri, pentru Reels / TikTok.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="season-note">🎄 Pentru Crăciun: trimite cererea până pe 17 decembrie (pachetul Moment, cu livrare prioritară, până pe 22 decembrie), ca melodia să ajungă sub brad la timp.</p>
+      </div>
+    </section>
+
+    <section id="intrebari" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span>Întrebări frecvente</span>
+          <h2 id="faq-title">Ce ne întreabă lumea</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>În cât timp primesc melodia?</summary>
+            <p>Termenul standard este de 3–5 zile lucrătoare de la confirmarea comenzii în scris. Pachetul Moment are livrare prioritară, în 48 de ore lucrătoare. Pentru o ocazie apropiată, scrie-ne mai întâi și îți spunem sincer dacă putem livra la timp — nu promitem ce nu putem respecta.</p>
+          </details>
+          <details>
+            <summary>Cum plătesc?</summary>
+            <p>Nu plătești pe site. După ce trimiți cererea, îți confirmăm în scris pachetul, suma finală și termenul, iar plata se face prin Aircash. Începem lucrul numai după această confirmare.</p>
+          </details>
+          <details>
+            <summary>Pot asculta melodia înainte să plătesc?</summary>
+            <p>Poți asculta mostrele demonstrative de pe site, ca să-ți faci o idee despre stil și calitate. Melodia ta personalizată se creează după confirmarea comenzii, iar fiecare pachet include o revizie, ca să ajustăm împreună detaliile importante.</p>
+          </details>
+          <details>
+            <summary>Melodia poate fi în română?</summary>
+            <p>Da. Poți alege limba melodiei: română sau engleză. Mostrele de pe site sunt în română. Spune-ne în formular ce preferi și ce atmosferă vrei.</p>
+          </details>
+          <details>
+            <summary>Ce se întâmplă dacă nu-mi place melodia?</summary>
+            <p>Fiecare pachet include o revizie. Spune-ne concret ce nu ți se potrivește — versuri, atmosferă, tempo — și ajustăm în limita pachetului ales. Reviziile suplimentare se stabilesc în scris, înainte de a le face.</p>
+          </details>
+          <details>
+            <summary>Ce primesc exact?</summary>
+            <p>Un fișier MP3 cu melodia ta personalizată, livrat pe e-mail. Pachetul Poveste adaugă coperta digitală și două variante de refren. Pachetul Moment adaugă videoclipul vertical cu versuri, pentru Reels / TikTok, și livrarea prioritară.</p>
+          </details>
+          <details>
+            <summary>Melodia rămâne doar a mea?</summary>
+            <p>Utilizarea și drepturile asupra materialului final se confirmă în scris, înainte de începerea lucrului. Nu folosim și nu imităm vocea unei persoane reale fără acordul acesteia, iar povestea ta nu apare public fără acordul tău.</p>
+          </details>
+        </div>
       </div>
     </section>
 
